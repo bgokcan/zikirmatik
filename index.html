@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zikirmatik</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#12473f">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<style>
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(vendor/amiri-arabic-400-normal.woff2) format('woff2');
+  unicode-range: U+20, U+A0, U+600-604, U+606-6FF, U+750-77F, U+890-891, U+8A0, U+8AC, U+8B6-8BD, U+8D1, U+8E4-8FE, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD, U+FE70-FE72, U+FE74, U+FE76-FEFC, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(vendor/amiri-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2212, U+2215, U+FEFF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(vendor/alegreya-sans-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B0, U+2B2, U+2B7-2B9, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113, U+A78B-A78C;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(vendor/alegreya-sans-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(vendor/alegreya-sans-latin-ext-500-normal.woff2) format('woff2');
+  unicode-range: U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B0, U+2B2, U+2B7-2B9, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113, U+A78B-A78C;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(vendor/alegreya-sans-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(vendor/alegreya-sans-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B0, U+2B2, U+2B7-2B9, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113, U+A78B-A78C;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(vendor/alegreya-sans-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+:root{--bg:#e9efec;--ink:#12332f;--soft:#4f6b66;--line:#b9cac4;--bead:#b96f0e;--btn:#12473f;--on:#f4faf7;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c211f;--ink:#e4f0ec;--soft:#93aea8;--line:#2b4a45;--bead:#eea63a;--btn:#1d5c51;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c211f;--ink:#e4f0ec;--soft:#93aea8;--line:#2b4a45;--bead:#eea63a;--btn:#1d5c51;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:'Alegreya Sans',system-ui,sans-serif;font-size:17px}
+main{max-width:26rem;margin:0 auto;padding:1.25rem 1rem 2rem;display:flex;flex-direction:column;gap:1rem;text-align:center}
+select,input,button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:.6rem;padding:.55rem .8rem;cursor:pointer}
+select{width:100%;background:var(--bg)}
+:focus-visible{outline:3px solid var(--bead);outline-offset:2px}
+#ar{font-family:'Amiri',serif;font-size:2rem;line-height:1.7;min-height:3.4rem}
+.row{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#ring{position:relative;width:min(100%,21rem);aspect-ratio:1;margin:0 auto}
+#ring svg{width:100%;height:100%}
+#ring circle{fill:var(--line)}
+#ring circle.on{fill:var(--bead)}
+#tap{position:absolute;inset:13%;border-radius:50%;border:0;background:var(--btn);color:var(--on);display:flex;flex-direction:column;align-items:center;justify-content:center;touch-action:manipulation;user-select:none}
+#tap:active{transform:scale(.97)}
+#n{font-size:4.5rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+#info{color:var(--soft);min-height:1.4em}
+.add input{flex:1;min-width:0;cursor:text}
+#mean{color:var(--soft);min-height:1.4em}
+section{display:flex;flex-direction:column;gap:.6rem}
+#alert{font-weight:700;color:var(--bead)}
+.ok{font-weight:700;font-size:1.1rem}
+.dua article{border-bottom:1px solid var(--line);padding:.9rem 0}
+.dua h2{font-size:1rem}
+.dua [lang=ar]{font-family:'Amiri',serif;font-size:1.6rem;line-height:2;margin:.3rem 0}
+summary{cursor:pointer}
+ul{list-style:none;padding:.5rem 0 0}
+li{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:.35rem 0}
+</style>
+</head>
+<body>
+<main>
+  <button id="install" type="button" hidden>Uygulamayı yükle</button>
+  <button type="button" onclick="const d=document.getElementById('dualar');d.open=true;d.scrollIntoView()">Peygamber dualarını göster</button>
+  <button id="tes" type="button" aria-pressed="false">Namaz tesbihatı (33 + 33 + 33)</button>
+  <select id="sel" aria-label="Zikir seç"></select>
+  <button id="del" type="button" hidden>Bu zikri sil</button>
+  <p id="ar" lang="ar" dir="rtl"></p>
+  <p id="oku" class="ok"></p>
+  <p id="mean"></p>
+  <div class="row" id="targets" aria-label="Hedef"></div>
+  <div id="ring">
+    <svg viewBox="0 0 100 100" aria-hidden="true"></svg>
+    <button id="tap" type="button" aria-label="Say"><span id="n">0</span><span id="of"></span></button>
+  </div>
+  <p id="info" aria-live="polite"></p>
+  <div class="row">
+    <button id="undo">Bir geri al</button>
+    <button id="reset">Sayacı sıfırla</button>
+  </div>
+  <div class="row add">
+    <input id="new" placeholder="Kendi zikrinizi yazın" aria-label="Yeni zikir" maxlength="60">
+    <button id="add">Ekle</button>
+  </div>
+  <div class="row">
+    <button id="vib" type="button">Titreşim</button>
+    <button id="snd" type="button">Tık sesi</button>
+  </div>
+  <section>
+    <h2>Namaz ve oruç vakitleri</h2>
+    <select id="city" aria-label="Şehir"></select>
+    <p id="next" aria-live="polite"></p>
+    <ul id="times"></ul>
+    <button id="rem" type="button">Hatırlatmaları aç</button>
+    <p id="alert" role="alert"></p>
+    <p><small>Vakitler Diyanet yöntemiyle hesaplanır; resmi takvimden farklı olabilir. Hatırlatma yalnızca bu sayfa açık ve ekrandayken çalışır.</small></p>
+  </section>
+  <details class="dua" id="dualar"><summary>Peygamber duaları</summary>
+    <article><h2>Hz. Âdem (A’râf 23)</h2><p lang="ar" dir="rtl">رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ</p><p class="ok">Rabbenâ zalemnâ enfüsenâ ve in lem tağfir lenâ ve terhamnâ lenekûnenne minel hâsirîn.</p><p>Rabbimiz, kendimize zulmettik. Bizi bağışlamaz ve bize acımazsan kaybedenlerden oluruz.</p></article>
+    <article><h2>Hz. Nûh (Hûd 47)</h2><p lang="ar" dir="rtl">رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُنْ مِنَ الْخَاسِرِينَ</p><p class="ok">Rabbi innî eûzü bike en es’eleke mâ leyse lî bihî ilm, ve illâ tağfir lî ve terhamnî ekün minel hâsirîn.</p><p>Rabbim, bilmediğim şeyi senden istemekten sana sığınırım. Beni bağışlamaz ve bana acımazsan kaybedenlerden olurum.</p></article>
+    <article><h2>Hz. İbrâhim (İbrâhîm 40)</h2><p lang="ar" dir="rtl">رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ</p><p class="ok">Rabbic’alnî mukîmes salâti ve min zürriyyetî, Rabbenâ ve tekabbel duâ.</p><p>Rabbim, beni ve soyumdan gelenleri namazı dosdoğru kılanlardan eyle. Rabbimiz, duamı kabul et.</p></article>
+    <article><h2>Hz. Yûsuf (Yûsuf 101)</h2><p lang="ar" dir="rtl">تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ</p><p class="ok">Teveffenî müslimen ve elhıknî bis sâlihîn.</p><p>Canımı Müslüman olarak al ve beni salihlerin arasına kat.</p></article>
+    <article><h2>Hz. Mûsâ (Tâhâ 25–28)</h2><p lang="ar" dir="rtl">رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي يَفْقَهُوا قَوْلِي</p><p class="ok">Rabbişrah lî sadrî ve yessir lî emrî vahlül ukdeten min lisânî yefkahû kavlî.</p><p>Rabbim, gönlüme genişlik ver, işimi kolaylaştır, dilimdeki düğümü çöz ki sözümü anlasınlar.</p></article>
+    <article><h2>Hz. Eyyûb (Enbiyâ 83)</h2><p lang="ar" dir="rtl">أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ</p><p class="ok">Ennî messeniyed durru ve ente erhamür râhimîn.</p><p>Başıma dert geldi; sen merhametlilerin en merhametlisisin.</p></article>
+    <article><h2>Hz. Yûnus (Enbiyâ 87)</h2><p lang="ar" dir="rtl">لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ</p><p class="ok">Lâ ilâhe illâ ente sübhâneke innî küntü minez zâlimîn.</p><p>Senden başka ilah yoktur, seni tenzih ederim. Ben gerçekten haksızlık edenlerden oldum.</p></article>
+    <article><h2>Hz. Zekeriyyâ (Enbiyâ 89)</h2><p lang="ar" dir="rtl">رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ</p><p class="ok">Rabbi lâ tezernî ferden ve ente hayrul vârisîn.</p><p>Rabbim, beni yalnız bırakma; sen vârislerin en hayırlısısın.</p></article>
+    <article><h2>Hz. Süleyman (Neml 19, bir bölümü)</h2><p lang="ar" dir="rtl">رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ</p><p class="ok">Rabbi evzi’nî en eşküra ni’metekelletî en’amte aleyye ve alâ vâlideyye.</p><p>Rabbim, bana ve anne babama verdiğin nimete şükretmeyi bana nasip et.</p></article>
+    <article><h2>Hz. Muhammed’e öğretilen dua (Tâhâ 114)</h2><p lang="ar" dir="rtl">رَبِّ زِدْنِي عِلْمًا</p><p class="ok">Rabbi zidnî ilmâ.</p><p>Rabbim, ilmimi artır.</p></article>
+  </details>
+  <details><summary>Son 7 gün</summary><ul id="hist"></ul></details>
+</main>
+<script src="vendor/adhan.umd.min.js"></script>
+<script>
+const base=[["Sübhanallah","سُبْحَانَ اللّٰهِ"],["Elhamdülillah","اَلْحَمْدُ لِلّٰهِ"],["Allahu Ekber","اَللّٰهُ أَكْبَرُ"],["Lâ ilâhe illallah","لَا إِلٰهَ إِلَّا اللّٰهُ"],["Estağfirullah","أَسْتَغْفِرُ اللّٰهَ"],["Salavat","اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ"],["Lâ havle velâ kuvvete illâ billâh","لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ"],["Sübhanallahi ve bihamdihî","سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ"],["Bismillahirrahmanirrahim","بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ"],["Hasbünallahü ve ni’mel vekîl","حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَكِيلُ"]];
+const means=["Allah her türlü eksiklikten uzaktır","Hamd Allah’a mahsustur","Allah en büyüktür","Allah’tan başka ilah yoktur","Allah’tan bağışlanma dilerim","Allah’ım, Muhammed’e rahmet eyle","Güç ve kuvvet ancak Allah’ın yardımıyladır","Allah’ı hamd ile tesbih ederim","Rahman ve Rahim olan Allah’ın adıyla","Allah bize yeter, O ne güzel vekildir"];
+let delArmed=null,delTimer;
+let s={sel:0,target:33,counts:{},custom:[],day:"",today:0,hist:[],vib:true,snd:false,tes:false,step:0};
+try{Object.assign(s,JSON.parse(localStorage.getItem("zikir"))||{})}catch(e){}
+const $=id=>document.getElementById(id),duas=[...document.querySelectorAll(".dua article")].map(a=>[a.querySelector("h2").textContent,a.querySelector("[lang=ar]").textContent,a.querySelector("p:not([lang]):not(.ok)").textContent,a.querySelector(".ok").textContent]),all=()=>base.concat(duas,s.custom.map(t=>[t,""]));
+const svg=document.querySelector("svg");
+for(let i=0;i<33;i++){const c=document.createElementNS("http://www.w3.org/2000/svg","circle"),a=i/33*2*Math.PI-Math.PI/2;c.setAttribute("cx",50+45.5*Math.cos(a));c.setAttribute("cy",50+45.5*Math.sin(a));c.setAttribute("r",3.7);svg.appendChild(c)}
+function newDay(){const d=new Date().toDateString();if(s.day!==d){if(s.today)s.hist=[[s.day,s.today]].concat(s.hist).slice(0,7);s.day=d;s.today=0}}
+function fill(){$("sel").replaceChildren(...all().map((z,i)=>new Option(z[0],i)));$("sel").value=s.sel}
+function draw(){
+  newDay();
+  const part=Math.min(2,Math.floor(s.step/33));
+  const zi=s.tes?part:(all()[s.sel]?s.sel:0),z=all()[zi];
+  const n=s.tes?s.step-part*33:s.counts[z[0]]||0,t=s.tes?33:s.target;
+  const cur=t&&n?(n-1)%t+1:n;
+  $("oku").textContent=z[3]||(zi===5?"Allahümme salli alâ Muhammed":"");
+  $("mean").textContent=z[2]||(zi<base.length?means[zi]:"");
+  $("sel").value=zi;$("sel").disabled=s.tes;$("targets").hidden=s.tes;
+  $("tes").setAttribute("aria-pressed",s.tes);
+  $("vib").setAttribute("aria-pressed",s.vib);$("snd").setAttribute("aria-pressed",s.snd);
+  const week=[[s.day,s.today]].concat(s.hist).filter(h=>Date.now()-new Date(h[0])<7*864e5);
+  $("hist").replaceChildren(...week.map(h=>{const li=document.createElement("li");for(const v of [new Date(h[0]).toLocaleDateString("tr-TR",{day:"numeric",month:"long"}),h[1]]){const e=document.createElement("span");e.textContent=v;li.appendChild(e)}return li}));
+  const own=!s.tes&&zi>=all().length-s.custom.length;
+  $("del").hidden=!own;
+  if(!own||delArmed!==zi)disarm();
+  const filled=t?Math.floor(cur/t*33):(n?(n-1)%33+1:0);
+  $("ar").textContent=z[1];$("n").textContent=cur;
+  $("of").textContent=t?"/ "+t:"serbest";
+  [...svg.children].forEach((c,i)=>c.classList.toggle("on",i<filled));
+  const done=t?Math.floor(n/t):0;
+  $("info").textContent=s.tes?(s.step>=99?"Tesbihat tamamlandı. Allah kabul etsin.":"Tesbihat: "+s.step+" / 99"):(t&&n&&cur===t?"Hedef tamamlandı. ":"")+(done?done+" tur, ":"")+"bugün toplam "+s.today;
+  [...$("targets").children].forEach(b=>b.setAttribute("aria-pressed",+b.dataset.t===t));
+  try{localStorage.setItem("zikir",JSON.stringify(s))}catch(e){}
+}
+function change(d){
+  if(s.tes&&(s.step+d<0||s.step+d>99))return;
+  newDay();
+  const k=s.tes?base[Math.min(2,Math.floor((d>0?s.step:s.step-1)/33))][0]:(all()[s.sel]||all()[0])[0],n=s.counts[k]||0;
+  if(s.tes)s.step+=d;else if(n+d<0)return;
+  s.counts[k]=Math.max(0,n+d);s.today=Math.max(0,s.today+d);
+  const end=s.tes?s.step%33===0:s.target&&(n+1)%s.target===0;
+  if(d>0&&s.vib&&navigator.vibrate)navigator.vibrate(end?[120,80,120]:20);
+  if(d>0&&s.snd)click(end?880:440);
+  draw();
+}
+[33,99,100,0].forEach(t=>{const b=document.createElement("button");b.dataset.t=t;b.textContent=t||"Serbest";b.onclick=()=>{s.target=t;draw()};$("targets").appendChild(b)});
+$("tap").onclick=()=>change(1);
+$("undo").onclick=()=>change(-1);
+let ac;
+function disarm(){clearTimeout(delTimer);delArmed=null;$("del").textContent="Bu zikri sil"}
+$("del").onclick=()=>{
+  const i=+$("sel").value;
+  if(delArmed!==i){delArmed=i;$("del").textContent="Silinsin mi? Tekrar dokunun";delTimer=setTimeout(disarm,3000);return}
+  const [name]=s.custom.splice(i-(all().length-s.custom.length),1);
+  delete s.counts[name];s.sel=0;disarm();fill();draw();
+};
+function click(f){try{ac=ac||new AudioContext();ac.resume();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.setValueAtTime(.15,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.06);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.07)}catch(e){}}
+$("tes").onclick=()=>{s.tes=!s.tes;s.step=0;draw()};
+$("vib").onclick=()=>{s.vib=!s.vib;draw()};
+$("snd").onclick=()=>{s.snd=!s.snd;draw()};
+let armed;
+$("reset").onclick=e=>{
+  const b=e.target;
+  if(!armed){b.textContent="Emin misiniz? Tekrar dokunun";armed=setTimeout(()=>{armed=0;b.textContent="Sayacı sıfırla"},3000);return}
+  clearTimeout(armed);armed=0;b.textContent="Sayacı sıfırla";
+  if(s.tes)s.step=0;else s.counts[(all()[s.sel]||all()[0])[0]]=0;
+  draw();
+};
+$("sel").onchange=e=>{s.sel=+e.target.value;draw()};
+$("add").onclick=()=>{const v=$("new").value.trim();if(!v)return;let i=all().findIndex(z=>z[0]===v);if(i<0){s.custom.push(v);i=all().length-1}s.sel=i;s.tes=false;$("new").value="";fill();draw()};
+document.querySelectorAll(".dua article").forEach((a,i)=>{const b=document.createElement("button");b.type="button";b.textContent="Bu duayı çek";b.onclick=()=>{s.tes=false;s.sel=base.length+i;draw();scrollTo(0,0)};a.appendChild(b)});
+fill();draw();
+const cities={"Anvers":[51.22,4.40,"Europe/Brussels"],"Brüksel":[50.85,4.35,"Europe/Brussels"],"Gent":[51.05,3.72,"Europe/Brussels"],"Rotterdam":[51.92,4.48,"Europe/Amsterdam"],"İstanbul":[41.01,28.98,"Europe/Istanbul"],"Ankara":[39.93,32.86,"Europe/Istanbul"],"İzmir":[38.42,27.14,"Europe/Istanbul"],"Konya":[37.87,32.48,"Europe/Istanbul"]};
+$("city").replaceChildren(...Object.keys(cities).map(c=>new Option(c)));
+if(!cities[s.city])s.city="Anvers";
+$("city").value=s.city;
+const names=[["fajr","İmsak (sahur biter)"],["sunrise","Güneş"],["dhuhr","Öğle"],["asr","İkindi"],["maghrib","Akşam (iftar)"],["isha","Yatsı"]];
+let rem=false,said="";
+function times(){
+  if(!window.adhan){$("next").textContent="Vakitler yüklenemedi. Sayfayı yenileyin.";return}
+  const [lat,lon,tz]=cities[s.city],now=Date.now();
+  const get=add=>{const [y,m,d]=new Intl.DateTimeFormat("en-CA",{timeZone:tz}).format(now+add*864e5).split("-").map(Number);return new adhan.PrayerTimes(new adhan.Coordinates(lat,lon),new Date(y,m-1,d),adhan.CalculationMethod.Turkey())};
+  const hm=t=>t.toLocaleTimeString("tr-TR",{timeZone:tz,hour:"2-digit",minute:"2-digit"});
+  const today=get(0);
+  $("times").replaceChildren(...names.map(([k,label])=>{const li=document.createElement("li");for(const v of [label,hm(today[k])]){const e=document.createElement("span");e.textContent=v;li.appendChild(e)}return li}));
+  const list=[today,get(1)].flatMap(p=>names.filter(x=>x[0]!=="sunrise").map(([k,label])=>[label,p[k]]));
+  const [label,at]=list.find(x=>x[1]>now-60000);
+  const min=Math.max(0,Math.ceil((at-now)/60000));
+  $("next").textContent="Sıradaki: "+label+", "+hm(at)+" ("+(min>=60?Math.floor(min/60)+" sa ":"")+min%60+" dk)";
+  if(!rem)return;
+  const early=label.startsWith("İmsak")?30:10;
+  const kind=min===0?"vakit":min<=early?"yakın":"";
+  if(kind&&said!==label+kind){said=label+kind;$("alert").textContent=kind==="vakit"?label+" vakti girdi.":label+" vaktine "+min+" dakika kaldı.";click(880);setTimeout(()=>click(880),300);if(navigator.vibrate)navigator.vibrate([200,100,200])}
+}
+$("city").onchange=e=>{s.city=e.target.value;said="";draw();times()};
+$("rem").onclick=e=>{rem=!rem;said="";e.target.textContent=rem?"Hatırlatmaları kapat":"Hatırlatmaları aç";$("alert").textContent="";if(rem)click(660);times()};
+times();setInterval(times,15000);
+</script>
+<script>
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
+let ask;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();ask=e;document.getElementById("install").hidden=false});
+document.getElementById("install").onclick=e=>{ask.prompt();e.target.hidden=true};
+addEventListener("appinstalled",()=>{document.getElementById("install").hidden=true});
+</script>
+</body>
+</html>
